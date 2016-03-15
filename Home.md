@@ -1,0 +1,1 @@
+Welcome to the Kingdom-Keys-Re-Coded wiki!
