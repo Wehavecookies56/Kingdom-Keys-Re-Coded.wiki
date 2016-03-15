@@ -1,0 +1,1 @@
+There are a lot of items in Kingdom Keys Re:Coded find them all here.
