@@ -3,3 +3,4 @@
 === [[Home]] ===
 
 * [[Translating Kingdom Keys]]
+* [[How to add 3D Models]]
