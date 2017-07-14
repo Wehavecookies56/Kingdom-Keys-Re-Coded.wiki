@@ -1,3 +1,1 @@
-Welcome to the Kingdom-Keys-Re-Coded wiki!
-
-Use the sidebar to navigate the wiki.
+This wiki is not being worked on, go to http://wehavecookies56.co.uk/Kingdom-Keys-Docs/
